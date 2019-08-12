@@ -1,4 +1,4 @@
-### **websites to check:**
+### **Websites to check:**
 
 https://news.ycombinator.com/
 
