@@ -6,3 +6,5 @@ In order to stay up to date, I have made a list of technologies I want to follow
 
 
 
+
+
