@@ -1,11 +1,8 @@
 # **Stay up to date**
 
-**1. Technologies to follow:**
+Good developers regularly check in on the news in their field -- every day! 
+In order to stay up to date, I have made a list of technologies I want to follow, a list of websites to check, a dashboard on Feedly, and screenshot of my twitter page.
 
-JavaScript / JS libraries <br>
-![loading](https://github.com/frankie9119/stay-up-to-date-Wiki/blob/master/img/js100.png)
 
-React<br>
-![loading](https://github.com/frankie9119/stay-up-to-date-Wiki/blob/master/img/react100.png)
 
 
