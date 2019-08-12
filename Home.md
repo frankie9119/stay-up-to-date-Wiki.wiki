@@ -9,7 +9,12 @@ In order to stay up to date, I have made a list of technologies I want to follow
 [1. Technologies to follow](https://github.com/frankie9119/stay-up-to-date-Wiki/wiki/1.-Technologies-to-follow)<br>
 [2. Websites to check](https://github.com/frankie9119/stay-up-to-date-Wiki/wiki/2.-Websites-to-check)<br>
 [3. My dashboard on Feedly](https://github.com/frankie9119/stay-up-to-date-Wiki/wiki/3.-My-dashboard-on-Feedly)<br>
-[4. My Twitter](https://github.com/frankie9119/stay-up-to-date-Wiki/wiki/4.-My-Twitter)
+[4. My Twitter](https://github.com/frankie9119/stay-up-to-date-Wiki/wiki/4.-My-Twitter)<br>
+
+
+I also keep my personal website up to date with my latest projects! <br>
+Check it out:<br>
+http://francasadei.com/
 
 
 
